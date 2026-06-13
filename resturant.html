@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Newnie's Restaurant Menu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('background.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .menu {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .category {
+      margin-bottom: 40px;
+    }
+
+    .category h2 {
+      margin-bottom: 20px;
+      border-bottom: 2px solid #333;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      width: 220px;
+      padding: 15px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: #ff6600;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .price {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #ff6600;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <h1>Newnie's Restaurant Menu</h1>
+
+    <div class="category">
+      <h2>Starters</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="starter1.jpg" alt="Soup">
+          <h3>Tomato Soup</h3>
+          <p class="price">₹120</p>
+        </div>
+        <div class="card">
+          <img src="starter2.jpg" alt="Salad">
+          <h3>Green Salad</h3>
+          <p class="price">₹150</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Main Course</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="main1.jpg" alt="Pizza">
+          <h3>Veggie Pizza</h3>
+          <p class="price">₹350</p>
+        </div>
+        <div class="card">
+          <img src="main2.jpg" alt="Pasta">
+          <h3>White Sauce Pasta</h3>
+          <p class="price">₹280</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Desserts</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="dessert1.jpg" alt="Ice Cream">
+          <h3>Chocolate Ice Cream</h3>
+          <p class="price">₹100</p>
+        </div>
+        <div class="card">
+          <img src="dessert2.jpg" alt="Cake">
+          <h3>Cheesecake</h3>
+          <p class="price">₹180</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
